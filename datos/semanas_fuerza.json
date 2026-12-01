@@ -13,11 +13,6 @@
           "fecha": "2026-12-03",
           "programa": "F16",
           "detalle": "Regenerativa otra vez: las piernas aún se recuperan"
-        },
-        {
-          "fecha": "2026-12-04",
-          "programa": "F38",
-          "detalle": "Primera vez: 2 series en todo, carga media-baja"
         }
       ]
     },
@@ -33,11 +28,6 @@
           "fecha": "2026-12-10",
           "programa": "F40",
           "detalle": "2 series en todo, cargas bajas"
-        },
-        {
-          "fecha": "2026-12-11",
-          "programa": "F38",
-          "detalle": "Completa: 3 series en C y D. Prueba si los 7 kg se te quedan cortos"
         }
       ]
     }

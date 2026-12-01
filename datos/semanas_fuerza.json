@@ -1,0 +1,9 @@
+{
+  "nota": "Sesiones de fuerza de la semana actual y la siguiente. Lo actualiza el entrenador (IA) al acabar cada semana. Luego se ejecuta tools/generar_portada.py y se hace push.",
+  "semanas": [
+    {"lunes": "2026-11-30", "sesiones": [
+      {"fecha": "2026-12-01", "programa": "F16", "detalle": "Regenerativa: solo movilidad, suave"}
+    ]},
+    {"lunes": "2026-12-07", "sesiones": []}
+  ]
+}

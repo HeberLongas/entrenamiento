@@ -56,4 +56,4 @@ function upd(c){const a=c.closest('.ex');a.classList.toggle('ok',[...a.querySele
 function save(){try{localStorage.setItem('fza',JSON.stringify(st))}catch(e){}}
 for(const c of boxes){c.checked=!!st[K(c.dataset.k)];upd(c);c.addEventListener('change',()=>{st[K(c.dataset.k)]=c.checked;upd(c);save()})}
 document.querySelector('.reset').addEventListener('click',()=>{for(const c of boxes){c.checked=false;st[K(c.dataset.k)]=false;upd(c)}save()});
-</script></body></html>
+}</script></body></html>

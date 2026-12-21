@@ -2,21 +2,6 @@
   "nota": "Sesiones de fuerza de la semana actual y la siguiente. Lo actualiza el entrenador (IA) al acabar cada semana. Luego se ejecuta tools/generar_portada.py y se hace push.",
   "semanas": [
     {
-      "lunes": "2026-12-14",
-      "sesiones": [
-        {
-          "fecha": "2026-12-15",
-          "programa": "F39",
-          "detalle": "3 series en C y D, 2 en el resto. Cargas medias, lejos del fallo en piernas"
-        },
-        {
-          "fecha": "2026-12-17",
-          "programa": "F40",
-          "detalle": "3 series en C y D, 2 en el resto. Cargas medias, lejos del fallo en piernas"
-        }
-      ]
-    },
-    {
       "lunes": "2026-12-21",
       "sesiones": [
         {
@@ -31,6 +16,26 @@
         },
         {
           "fecha": "2026-12-25",
+          "programa": "F38",
+          "detalle": "Tren superior. 3 series en C y D, 2 en el resto. Puede llegar al fallo en la última serie"
+        }
+      ]
+    },
+    {
+      "lunes": "2026-12-28",
+      "sesiones": [
+        {
+          "fecha": "2026-12-29",
+          "programa": "F39",
+          "detalle": "3 series en C y D, 2 en el resto. Cargas medias-altas. Piernas lejos del fallo"
+        },
+        {
+          "fecha": "2026-12-31",
+          "programa": "F40",
+          "detalle": "3 series en C y D, 2 en el resto. Cargas medias-altas. Piernas lejos del fallo. Si vas a pasar de 1h15: 2 series en D2 y D3"
+        },
+        {
+          "fecha": "2027-01-01",
           "programa": "F38",
           "detalle": "Tren superior. 3 series en C y D, 2 en el resto. Puede llegar al fallo en la última serie"
         }

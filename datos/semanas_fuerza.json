@@ -5,19 +5,14 @@
       "lunes": "2026-12-21",
       "sesiones": [
         {
-          "fecha": "2026-12-22",
-          "programa": "F39",
-          "detalle": "3 series en C y D, 2 en el resto. Cargas medias a medias-altas. Piernas lejos del fallo"
-        },
-        {
-          "fecha": "2026-12-24",
+          "fecha": "2026-12-26",
           "programa": "F40",
           "detalle": "3 series en C y D, 2 en el resto. Cargas medias a medias-altas. Piernas lejos del fallo"
         },
         {
-          "fecha": "2026-12-25",
-          "programa": "F38",
-          "detalle": "Tren superior. 3 series en C y D, 2 en el resto. Puede llegar al fallo en la última serie"
+          "fecha": "2026-12-27",
+          "programa": "F39",
+          "detalle": "3 series en C y D, 2 en el resto. Cargas medias a medias-altas. Piernas lejos del fallo"
         }
       ]
     },
